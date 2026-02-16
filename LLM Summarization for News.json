@@ -1,5 +1,5 @@
 {
-  "name": "LLM",
+  "name": "LLM Summarization for News",
   "nodes": [
     {
       "parameters": {
